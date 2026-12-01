@@ -8,6 +8,7 @@ excerpt: "December is the best time for Hartford business owners to organize ins
 image: adobestock-2151885684.png
 image_alt: "A business owner reviewing a calendar and documents at a desk in winter"
 tags: ["Compliance", "Year-End Planning"]
+categories: [c-d48863]
 meta_title: "Business Compliance Calendar for Owners | Buss CPA"
 meta_description: "Build a business compliance calendar: insurance renewals, contract terms, license dates, and state filings. A December guide from a Hartford, SD CPA."
 target_keyword: "business compliance calendar"

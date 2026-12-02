@@ -1,5 +1,5 @@
 ---
-title: "The Job-Site R&D Checklist: Documenting Technical Uncertainty Without Slowing Down Your Crew"
+title: "Design-Build and How It Relates to the R&E Credit"
 slug: the-job-site-r-d-checklist-documenting-technical-uncertainty
 date: 2026-12-02
 content_type: blog

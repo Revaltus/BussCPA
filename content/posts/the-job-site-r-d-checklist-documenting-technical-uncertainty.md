@@ -1,6 +1,6 @@
 ---
 title: "Design-Build and How It Relates to the R&E Credit"
-slug: the-job-site-r-d-checklist-documenting-technical-uncertainty
+slug: design-build-and-the-r-e-credit
 date: 2026-12-02
 content_type: blog
 author: "James Buss, CPA"
@@ -13,7 +13,7 @@ meta_title: "Design-Build and the R&E Tax Credit | Buss CPA"
 meta_description: "Learn how design-build construction companies can qualify for the Section 41 R&E tax credit, from the four-part test to eligible expenses. Talk with Buss CPA."
 target_keyword: "design-build R&E tax credit"
 secondary_keywords: ["Section 41 R&D tax credit construction", "four-part test R&D credit", "qualified activities design-build", "eligible R&D credit expenses"]
-canonical_url: https://busscpa.us/resources/the-job-site-r-d-checklist-documenting-technical-uncertainty
+canonical_url: https://busscpa.us/resources/design-build-and-the-r-e-credit
 schema_markup: "FAQPage"
 answer_block: "Design-build construction companies can qualify for the Section 41 R&D (R&E) tax credit when a project meets the four-part test: permitted purpose, technological in nature, uncertainty, and process of experimentation. Eligible expenses fall into three categories: employee wages, supplies, and contract research, supported by documentation that ties the activities to the credit."
 faq_block: [{"question":"Does a construction company need a dedicated R&D department to qualify?","answer":"No. Construction companies routinely qualify with design-build projects based on the creation of a new or improved design solution or corresponding process, even without a formal R&D function."},{"question":"What types of projects usually get disqualified?","answer":"Not every construction project is eligible for the credit. There must be a discovery of new information, whether it be the design of a new solution or its improvement. Examples of non-qualified projects include maintenance and repair work, adaptation and duplication work, aesthetic and cosmetic changes, and Bid-Spec and Design-Bid-Build work."},{"question":"What supporting documentation is needed to substantiate the credit claims?","answer":"Supporting documentation is required to prove the nexus between the credit being claimed and the activities being performed. Examples include time-tracking logs, CAD/BIM drawings, project and meeting notes, testing results, and contracts."},{"question":"What if we do not have time-tracking capabilities?","answer":"Even if no time-tracking systems are in place, reasonable estimates are allowable. However, there must be corroborating evidence to support these estimates."},{"question":"Does the project need to be successful to be eligible for the R&D credit?","answer":"No. The R&D credit rewards the attempt, not the success, of the project. As long as the project passes the four-part test, it is still eligible for the credit."}]

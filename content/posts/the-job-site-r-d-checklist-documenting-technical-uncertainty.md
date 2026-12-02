@@ -1,14 +1,14 @@
 ---
 title: "Design-Build and How It Relates to the R&E Credit"
 slug: design-build-and-the-r-e-credit
-date: 2026-12-02
+date: 2026-12-01
 content_type: blog
 author: "James Buss, CPA"
 excerpt: "Learn how the Section 41 R&E tax credit applies to design-build construction companies, including the four-part test, qualified activities, and eligible expenses."
-image: contractor-reviewing-plans-on-job-site.jpg
+image: buss-cpa-design-build-r-e.png
 image_alt: "Construction foreman reviewing building plans on a tablet at a job site"
 tags: ["R&D tax credit", "R&E tax credit", "Construction", "Design-build"]
-categories: [c-a2408c, c-ff1292]
+categories: [c-a2408c, c-d48863]
 meta_title: "Design-Build and the R&E Tax Credit | Buss CPA"
 meta_description: "Learn how design-build construction companies can qualify for the Section 41 R&E tax credit, from the four-part test to eligible expenses. Talk with Buss CPA."
 target_keyword: "design-build R&E tax credit"

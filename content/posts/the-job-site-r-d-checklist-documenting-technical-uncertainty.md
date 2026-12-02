@@ -18,15 +18,15 @@ schema_markup: "FAQPage"
 answer_block: "Design-build construction companies can qualify for the Section 41 R&D (R&E) tax credit when a project meets the four-part test: permitted purpose, technological in nature, uncertainty, and process of experimentation. Eligible expenses fall into three categories: employee wages, supplies, and contract research, supported by documentation that ties the activities to the credit."
 faq_block: [{"question":"Does a construction company need a dedicated R&D department to qualify?","answer":"No. Construction companies routinely qualify with design-build projects based on the creation of a new or improved design solution or corresponding process, even without a formal R&D function."},{"question":"What types of projects usually get disqualified?","answer":"Not every construction project is eligible for the credit. There must be a discovery of new information, whether it be the design of a new solution or its improvement. Examples of non-qualified projects include maintenance and repair work, adaptation and duplication work, aesthetic and cosmetic changes, and Bid-Spec and Design-Bid-Build work."},{"question":"What supporting documentation is needed to substantiate the credit claims?","answer":"Supporting documentation is required to prove the nexus between the credit being claimed and the activities being performed. Examples include time-tracking logs, CAD/BIM drawings, project and meeting notes, testing results, and contracts."},{"question":"What if we do not have time-tracking capabilities?","answer":"Even if no time-tracking systems are in place, reasonable estimates are allowable. However, there must be corroborating evidence to support these estimates."},{"question":"Does the project need to be successful to be eligible for the R&D credit?","answer":"No. The R&D credit rewards the attempt, not the success, of the project. As long as the project passes the four-part test, it is still eligible for the credit."}]
 ---
-For [construction companies](/industries/construction) with design-build capabilities, the Section 41 R&D tax credit, also known as the Research and Experimentation (R&E) tax credit, is among the most underutilized incentives in the tax code. The R&D tax credit is available to any industry, but projects must meet a four-part test and include supporting documentation that establishes the nexus between the activities performed and the credit being claimed.
+For [construction companies](/industries/construction) with design-build capabilities, the Section 41 R&D tax credit, also known as the Research and Experimentation (R&E) tax credit, is among the most underutilized incentives in the tax code. The R&D tax credit is available to any industry, but projects have to meet a four-part test and include supporting documentation that establishes the connection between the activities performed and the credit being claimed.
 
 ## The Four-Part Test
 
-Under the four-part test, all four parts must be met for a project to qualify.
+Under the four-part test, all four parts need to be met for a project to qualify.
 
 **1. Permitted Purpose**
 
-To pass this test, a company must be developing either a new or improved business component, whether that be a product, process, technique, or computer software. For design-build projects, this could be the designs themselves or the corresponding processes for building the solution optimally.
+To pass this test, a company is required to be developing either a new or improved business component, whether that be a product, process, technique, or computer software. For design-build projects, this could be the designs themselves or the corresponding processes for building the solution optimally.
 
 **2. Technological in Nature**
 
@@ -34,21 +34,21 @@ For this test to pass, the research being conducted must rely upon principles of
 
 **3. Uncertainty**
 
-At the onset of the project, there must be information being sought to eliminate technical risks or challenges related to the capability, methodology, and/or appropriate design of the solution. For the construction industry, this may involve achieving structural tolerances, accommodating site constraints, or selecting the optimal solution based on the client's technical requirements and specifications.
+At the onset of the project, there needs to be information being sought to eliminate technical risks or challenges related to the capability, methodology, and/or appropriate design of the solution. For the construction industry, this may involve achieving structural tolerances, accommodating site constraints, or selecting the optimal solution based on the client's technical requirements and specifications.
 
 **4. Process of Experimentation**
 
-Once technical challenges are identified, there must be an iterative process to eliminate the uncertainties and evaluate the most optimal solution, whether it be through modeling, engineering calculations, or systematic trial and error.
+Once technical challenges are identified, an iterative process is required to eliminate the uncertainties and evaluate the most optimal solution, whether it be through modeling, engineering calculations, or systematic trial and error.
 
-Once the project meets the four-part test, we can look into which activities qualify for the credit.
+Looking into which activities that qualify for the credit can take place once the project meets the four-part test.
 
 ## Why Construction Companies Potentially Qualify for R&D Tax Credits
 
-When considering a design-build project, one must first examine the types of activities involved throughout the project. Even if a project passes the four-part test, it does not mean that every activity can be included and credited. To qualify, activities must be directly tied to the discovery of new information, whether that be the development of a new design solution or the improvement of an existing one. If a client has specific requirements or specifications that must be met but does not have a design or solution in place, this is where R&D can be involved.
+When considering a design-build project, the types of activities involved throughout the project have to be examined first. Even if a project passes the four-part test, it doesn't mean that every activity can be included and credited. To qualify, activities have to be directly tied to the discovery of new information, whether that's the development of a new design solution or the improvement of an existing one. If a client has specific requirements or specifications that have to be met but doesn't have a design or solution in place, this is where R&D can be involved.
 
 ## Qualified Activities in the Construction Industry
 
-Once a design-build project passes the four-part test, one must then evaluate whether the activities are qualified or non-qualified. Below are some examples of common activities seen in the design-build landscape.
+Once a design-build project passes the four-part test, the next step is to evaluate whether the activities are qualified or non-qualified. Below are some examples of common activities seen in the design-build landscape.
 
 **Qualified:**
 
@@ -70,11 +70,11 @@ Once a design-build project passes the four-part test, one must then evaluate wh
 - Commissioning
 - Warranty/Maintenance Work
 
-When determining whether an activity is qualified, one must look to the purpose. The activity will likely qualify if it is directly tied to the development of new or improved functionality, performance, reliability, or quality of the solution.
+You have to look to the purpose when determining whether an activity is qualified. The activity will likely qualify if it is directly tied to the development of new or improved functionality, performance, reliability, or quality of the solution.
 
 ## Eligible Expenses for the R&D Credit
 
-Once the qualified activities are identified within a qualified project, we can then review the associated expenses. Three main categories of expenses are eligible for the credit:
+Once the qualified activities are identified within a qualified project, the associated expenses can be reviewed. These are the three main categories of expenses that are eligible for the credit:
 
 **1. Employee Wages**
 
@@ -95,7 +95,7 @@ Materials can also be included. But to qualify, these materials must be tangible
 
 **3. Contract Research**
 
-Third-party consultants and sub-contractors can also be included up to 65 percent of the total cost. However, you must retain economic risk as well as substantial rights to the research.
+Third-party consultants and sub-contractors can also be included up to 65 percent of the total cost, but economic risk has to be retained as well as substantial rights to the research.
 
 ## Claiming the R&D Tax Credit
 

@@ -1,7 +1,7 @@
 ---
 title: "The December Compliance Calendar: Map Your Business's Year Ahead"
 slug: the-december-compliance-calendar-map-your-businesss-year-ahe
-date: 2026-11-24
+date: 2026-12-01
 content_type: blog
 author: "James Buss, CPA"
 excerpt: "December is the best time for Hartford business owners to organize insurance renewals, contract terms, license dates, and state filings before January arrives. Here is how to build a calendar that works."

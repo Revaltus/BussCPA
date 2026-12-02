@@ -99,5 +99,3 @@ Third-party consultants and sub-contractors can also be included up to 65 percen
 ## Claiming the R&D Tax Credit
 
 Buss CPA can help you identify, document, and defend qualifying expenses. To discuss whether your construction or design-build company may qualify, [contact Buss CPA](/contact).
-
-## Which job-site work can qualify

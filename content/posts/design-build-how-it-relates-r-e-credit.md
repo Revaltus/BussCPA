@@ -1,5 +1,5 @@
 ---
-title: "Design-Build and How It Relates to the R&E Credit"
+title: "Exploring the Relationship Between Design-Build and the R&E Credit"
 slug: design-build-and-the-r-e-credit
 date: 2026-12-01
 content_type: blog
@@ -20,7 +20,7 @@ faq_block: [{"question":"Does a construction company need a dedicated R&D depart
 ---
 
 
-*By Buss CPA — Accounting, tax and advisory firm in South Dakota, serving clients in Hartford, the Greater Sioux Falls area, and across the United States.*
+*By Buss CPA, Accounting, tax and advisory firm in South Dakota, serving clients in Hartford, the Greater Sioux Falls area, and across the United States.*
 
 For [construction companies](/industries/construction) with design-build capabilities, the Section 41 R&D tax credit, also known as the Research and Experimentation (R&E) tax credit, is among the most underutilized incentives in the tax code. The R&D tax credit is available to any industry, but projects have to meet a four-part test and include supporting documentation that establishes the connection between the activities performed and the credit being claimed.
 

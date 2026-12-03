@@ -1,5 +1,5 @@
 ---
-title: "Design-Build and How It Relates to the R&E Credit"
+title: "Exploring the Relationship Between Design-Build and the R&E Credit"
 slug: design-build-and-the-r-e-credit
 date: 2026-12-01
 content_type: blog
@@ -9,10 +9,10 @@ image: buss-cpa-design-build-r-e.png
 image_alt: "Construction foreman reviewing building plans on a tablet at a job site"
 tags: ["R&D tax credit", "R&E tax credit", "Construction", "Design-build"]
 categories: [c-a2408c, c-d48863]
-meta_title: "Design-Build and the R&E Tax Credit | Buss CPA"
-meta_description: "Learn how design-build construction companies can qualify for the Section 41 R&E tax credit, from the four-part test to eligible expenses. Talk with Buss CPA."
+meta_title: "Design-Build and the R&E Credit Relationship | Buss CPA"
+meta_description: "Explore how design-build projects relate to the Section 41 R&E credit, from the four-part test to eligible expenses. Talk with Buss CPA."
 target_keyword: "design-build R&E tax credit"
-secondary_keywords: ["Section 41 R&D tax credit construction", "four-part test R&D credit", "qualified activities design-build", "eligible R&D credit expenses"]
+secondary_keywords: ["design-build and the R&E credit", "Section 41 R&D tax credit construction", "four-part test R&D credit", "qualified activities design-build", "eligible R&D credit expenses"]
 canonical_url: https://busscpa.us/resources/design-build-and-the-r-e-credit
 schema_markup: "FAQPage"
 answer_block: "Design-build construction companies can qualify for the Section 41 R&D (R&E) tax credit when a project meets the four-part test: permitted purpose, technological in nature, uncertainty, and process of experimentation. Eligible expenses fall into three categories: employee wages, supplies, and contract research, supported by documentation that ties the activities to the credit."
@@ -20,7 +20,7 @@ faq_block: [{"question":"Does a construction company need a dedicated R&D depart
 ---
 
 
-*By Buss CPA — Accounting, tax and advisory firm in South Dakota, serving clients in Hartford, the Greater Sioux Falls area, and across the United States.*
+*By Buss CPA, Accounting, tax and advisory firm in South Dakota, serving clients in Hartford, the Greater Sioux Falls area, and across the United States.*
 
 For [construction companies](/industries/construction) with design-build capabilities, the Section 41 R&D tax credit, also known as the Research and Experimentation (R&E) tax credit, is among the most underutilized incentives in the tax code. The R&D tax credit is available to any industry, but projects have to meet a four-part test and include supporting documentation that establishes the connection between the activities performed and the credit being claimed.
 

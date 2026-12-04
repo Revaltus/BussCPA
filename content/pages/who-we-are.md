@@ -128,10 +128,6 @@ Staff Accountant
 photo: Lisa-26.png
 Tax Administrator
 
-### Keely Mehling, CPA
-photo: keely-mehling-avatar.svg
-Client Manager
-
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Meet the team behind your outsourced accounting department
 

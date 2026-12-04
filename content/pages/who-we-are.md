@@ -97,30 +97,40 @@ icon: Zap
 
 We invest in the latest accounting software platforms that integrate cleanly with construction job-costing software, farm management tools, and legal trust accounting systems.
 
-<!-- block: team-grid | variant: 2-col -->
-## Get to know the people managing your books and tax strategy
-
-Outsourced accounting works because the people behind it know your business, not because the software does the thinking. Here's who you'll actually be working with.
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
 
 ### James Buss, CPA
-Founder & Owner
+photo: James-26.png
+Shareholder
 
-James founded BussCPA in Hartford with a straightforward goal: give local businesses and families the kind of accounting support usually reserved for companies with an in-house CFO. He sets the standard for how the firm treats construction, agriculture, and professional-service clients, and he's the person setting the tax strategy behind larger client accounts.
+### Cindy Buss
+photo: Cindy-26.png
+Operations Manager
 
-### The Outsourced Accounting Team
-Bookkeeping, Payroll & Financial Reporting
+### Keely Larson, CPA
+photo: Keely-26.png
+Client Manager
 
-This group handles the daily work: transaction coding, payroll runs, reconciliations, and monthly financial statements. They're the ones who know your chart of accounts as well as you know your own operation.
+### Alyssa Giedd
+photo: Alyssa-26.png
+Client Manager/Onboarding Specialist
 
-### The Advisory Team
-Business Advisory & CFO-Level Support
+### Jayma Popkes
+photo: Jayma-26.png
+Staff Accountant
 
-When a client needs help reading the numbers, not just recording them, this team steps in. Cash flow planning, entity structure questions, and growth decisions run through here.
+### Adrian Miedema
+photo: Adrian-26-2.png
+Staff Accountant
 
-### The Tax Team
-Personal & Business Tax Preparation
+### Lisa Tetzlaff
+photo: Lisa-26.png
+Tax Administrator
 
-From personal income tax returns to business filings tied to construction, agriculture, and trust entities, this team makes sure the return matches the strategy set earlier in the year.
+### Keely Mehling, CPA
+photo: keely-mehling-avatar.svg
+Client Manager
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions About Meet the team behind your outsourced accounting department

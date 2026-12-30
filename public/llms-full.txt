@@ -2127,6 +2127,407 @@ If anything on this page raises a question about your account, your data, or how
 
 ## Resources
 
+### South Dakota R&D Tax Credit: How Contractors Claim the Federal Credit Through a Pass-Through Entity
+URL: /resources/no-state-income-tax-no-state-r-d-credit-what-south-dakota-co
+
+Most Hartford and Sioux Falls builders have never looked at the research credit because they assume it belongs to labs and software companies. Meanwhile, a contractor who engineers a new wall assembly, solves a tricky foundation problem on expansive soil, or builds a repeatable prefab process may be doing work the IRS defines as qualified research. South Dakota has no state income tax, so there is no state credit to stack on top. The federal credit is the whole game, and it reaches your personal return through your S corporation or partnership.
+
+## South Dakota has no state R&D credit because it has no state income tax
+
+States that tax income often offer their own research credit, and contractors there can claim a federal credit and a state credit on the same project. South Dakota does not have an individual or corporate income tax, so it has no state credit to offer. That keeps the conversation simple: one credit, one form, one set of rules.
+
+Contractors here do pay the contractors' excise tax, which is a tax on gross receipts from realty improvement work (2% at the time of writing). Because it is figured on receipts rather than profit, a research credit does not reduce it. Confirm current rates and what is taxable on the [South Dakota Department of Revenue](https://dor.sd.gov) site.
+
+One caution for Dell Rapids and other border-area builders. If an owner lives in Minnesota or Iowa, or the entity does work there, that state's income tax and credit rules can apply even though your shop is in South Dakota. Minnesota, for example, has its own research credit. Tell us where owners live and where crews work, and we will sort out which rules apply.
+
+## What counts as research for a contractor
+
+The federal credit comes from Section 41 of the Internal Revenue Code. Work qualifies only if it passes all four parts of the IRS test:
+
+1. **Permitted purpose.** You are developing or improving a product, process, or design for function, performance, reliability, or quality. Looks and style alone do not count.
+2. **Technological in nature.** The work relies on engineering, physical science, or computer science.
+3. **Elimination of uncertainty.** At the start, you did not know the right design or method, or whether one could be achieved.
+4. **Process of experimentation.** You evaluated alternatives through modeling, testing, trial installations, or revised designs.
+
+In practice, that can look like a design-build firm engineering a new structural system for a hog barn, a framing contractor developing a wall assembly that hits a tighter energy target, or a concrete crew testing mixes and curing methods for winter pours. Routine construction using known methods does not qualify, and neither does work done after the design is settled. Our post on [design-build and the R&E credit](/resources/design-build-how-it-relates-r-e-credit) walks through the four-part test with more project examples.
+
+## How the credit is calculated, with a Hartford example
+
+The credit is built on qualified research expenses, or QREs. Those include wages for employees doing or directly supervising the research, supplies used in it, and 65% of what you pay outside contractors for qualified research. The IRS explains the credit and the form used to claim it on its [Form 6765 page](https://www.irs.gov/forms-pubs/about-form-6765).
+
+Most small contractors use the alternative simplified credit. It equals 14% of QREs that exceed 50% of your average QREs over the prior three years. If you had no QREs in any of those three years, the rate drops to 6% of current-year QREs.
+
+Here is an illustration. Say a Hartford design-build S corporation has two equal owners and these numbers:
+
+| Item | Amount |
+|---|---|
+| Wages for qualifying design and testing time | $180,000 |
+| Supplies used in testing and prototypes | $20,000 |
+| Outside engineering ($30,000 paid, 65% counts) | $19,500 |
+| **Total QREs** | **$219,500** |
+| Three-year average QREs | $120,000 |
+| Base amount (50% of average) | $60,000 |
+| QREs above base | $159,500 |
+| **Credit at 14%** | **$22,330** |
+
+Each owner's share is $11,165. These figures are invented for illustration. Your real number depends on how much time your people actually spend on qualifying work, and that is where documentation matters.
+
+Two more points on the math. Under Section 280C, you either reduce your research deduction by the credit or elect a reduced credit on Form 6765. Also, 2025 federal legislation restored the option to deduct domestic research costs in the year paid (new Section 174A) after several years of mandatory amortization. How that interacts with the credit depends on your year, so we model it before filing.
+
+## How the credit flows through an S corp or partnership
+
+Most South Dakota contractors operate as an S corporation, a multi-member LLC taxed as a partnership, or a single-member LLC. The credit follows the tax treatment of the entity.
+
+| Entity type | Where the credit is computed | How owners claim it |
+|---|---|---|
+| Sole proprietor or single-member LLC | Form 6765 with your personal return | Form 3800 (general business credit) on your Form 1040 |
+| S corporation | Form 6765 filed with Form 1120-S | Shown on each shareholder's Schedule K-1 by ownership percentage, claimed on Form 3800 |
+| Partnership or multi-member LLC | Form 6765 filed with Form 1065 | Shown on each partner's Schedule K-1 per the partnership agreement, claimed on Form 3800 |
+| C corporation | Form 6765 with Form 1120 | Offsets the corporation's own federal tax |
+
+Because South Dakota has no income tax, nothing happens at the state level in any of these cases. There is no state pass-through return and no state credit to track. The credit simply lands on the owner's federal return, where it offsets federal income tax on the contractor's share of profit.
+
+## Limits that catch owners off guard
+
+The credit is a general business credit, so it cannot reduce your tax below the floor set by the Form 3800 limitation. A year with low taxable income can leave part of the credit unused. Unused amounts can generally be carried back one year and forward up to 20 years, so they are not lost, but the cash benefit is delayed.
+
+Owners who do not materially participate in the business face passive activity limits. A silent investor in your LLC may not be able to use their share of the credit right away.
+
+Startups have one more option. A qualified small business with under $5 million in gross receipts that had no gross receipts more than five years back can elect to apply up to $500,000 of the credit against payroll taxes instead. That election is made on Form 6765, and it generally does not fit an established contractor. Most Hartford firms with years of revenue will claim the credit against income tax.
+
+## Documentation that holds up if the IRS asks
+
+The credit is only as strong as the records behind it. The IRS has also been revising Form 6765 to ask for more detail by business component, so check the current instructions each year. What works for a contractor:
+
+- Track project-level time for the people doing design, engineering, and testing, not just job-costing hours.
+- Keep design iterations, test results, mockups, and change notes tied to the job.
+- Code supplies used in testing or prototypes separately from ordinary job materials.
+- Keep contracts and invoices from outside engineers showing who bore the risk and who owned the results.
+
+This is easier when your books are built for it. With our outsourced accounting, project time and costs live in your online books in real time, so the support exists before anyone asks for it. If you want a second look at how your job costing is set up, our [construction accounting team](/industries/construction) works with builders on exactly that.
+
+## Where entity choice comes in
+
+Because the credit passes to owners, the entity decides how it is allocated and how much of it you can use. An S corporation allocates strictly by ownership percentage. A partnership can allocate by agreement, within the tax rules. A change in owner pay, distributions, or ownership can shift who benefits and whether anyone has enough tax liability to absorb the credit.
+
+That is a good reason to look at the credit alongside an [entity type analysis](/what-we-do/advisory/entity-type-analysis). We build the projection on your real numbers: compensation, expected profit, QREs, and each owner's other income. Then we can say whether the credit is worth pursuing this year or whether it is better to build documentation now and claim it later. Both James Buss, CPA, and Keely Larson, CPA, are members of the AICPA and the South Dakota CPA Society, and one of them will talk this through with you directly.
+
+## Common Questions
+
+**Does South Dakota have a state R&D tax credit?**
+
+No. South Dakota has no individual or corporate income tax, so there is no state research credit. Contractors claim only the federal credit under Section 41, using Form 6765. That credit passes through S corporations and partnerships to the owners' federal returns. Owners who live or work in other states may have separate state rules to consider.
+
+**Can a small contractor really qualify for the federal research credit?**
+
+Yes, if the work meets the four-part test. Contractors who design custom structural systems, develop new building methods, or test materials against performance targets can qualify. Routine construction with known methods does not. Qualification is project by project, and it depends on records showing the uncertainty you faced and the alternatives you tested.
+
+**Does the credit reduce South Dakota's contractors' excise tax?**
+
+No. The contractors' excise tax is based on gross receipts from realty improvement contracts, not on profit. A federal income tax credit has no effect on it. Check the South Dakota Department of Revenue site for current rates and what is taxable.
+
+**How does an S corporation owner get the credit?**
+
+The S corporation computes the credit on Form 6765 and reports each shareholder's share on Schedule K-1 based on ownership percentage. Each shareholder then claims it on Form 3800 with their personal return. Use of the credit is limited by their federal tax liability and, for non-participating owners, by passive activity rules.
+
+## Find out whether your projects qualify
+
+If you build in Hartford, Sioux Falls, or Dell Rapids and think some of your work involves real engineering problems, [call or send us a note](/contact). A person at Buss CPA answers the phone, and we will look at your projects, your entity, and your owners' returns to tell you whether the federal credit is worth claiming.
+
+---
+
+
+### The January meeting every Hartford contractor should hold
+URL: /resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
+
+Most contractors we meet make their biggest money decisions in a truck, between job sites, with half the numbers in front of them. Owner pay gets set by whatever the bank balance says that week. The skid steer gets bought in November because a dealer called. The same margin leak that cost you $40,000 last year is still there in April. A single structured meeting in the first two weeks of January fixes most of that, and it costs you about 90 minutes.
+
+This is the year-end business owner meeting we recommend for construction clients in Hartford and the Sioux Falls area. It has an agenda, a short list of documents, and one required output: a written action list with names and dates on it.
+
+## Why the first two weeks of January beat March
+
+Busy season in South Dakota construction doesn't wait for your calendar. By the time frost leaves the ground, your estimating, crew scheduling and material orders crowd out anything that feels like planning. January is the one stretch where crews are slower and your attention is available.
+
+There is also a hard deadline that makes early January the right window. The fourth-quarter estimated tax payment for individual owners is due January 15. Form 1099-NEC for your subcontractors and W-2s for your crew are due January 31. If you wait until March to sit down, you've already missed the chance to make the Q4 payment based on a real projection instead of a guess.
+
+South Dakota has no state personal income tax, which simplifies the math but doesn't remove the work. Your federal exposure, your payroll taxes and South Dakota's contractors' excise tax and sales tax obligations all still need to line up with what you actually earned. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a useful reference for the federal side of that checklist.
+
+## Who sits at the table and what to bring
+
+Keep the room small. If you own the business alone, that's you, your bookkeeper or controller, and your CPA. If you have a partner, both of you attend, because pay and distribution conversations go badly when one partner hears the number second-hand.
+
+Ask everyone to bring the same short packet:
+
+- A job profitability report for every job closed in the year, showing estimated margin against actual margin
+- Your work-in-progress schedule, with over-billings and under-billings
+- Accounts receivable aging, including retainage you are still owed
+- A year-to-date profit and loss statement and balance sheet, closed through December
+- A list of equipment with purchase dates and what you expect to replace or add
+- Payroll totals, including owner wages, and the current backlog of signed work
+
+At Buss CPA, clients get real-time online access to their financial data, so this packet is already sitting in the portal. Nobody has to dig through emails the night before. If your books are three months behind, the first action item is catching them up, and that is useful to learn in January rather than in April.
+
+## The 90-minute agenda
+
+Here is the time split we use. It front-loads the numbers and saves the decisions for the second half, when everyone has seen the same data.
+
+| Time | Topic | What gets decided |
+|---|---|---|
+| 0–20 min | Last year by job and by crew | Which job types made money, which didn't |
+| 20–35 min | This year's targets | Revenue, gross margin, backlog and cash goals |
+| 35–60 min | Owner pay and distributions | Salary, distribution schedule, Q4 estimate |
+| 60–75 min | Equipment and major purchases | Buy, lease, wait, and when |
+| 75–90 min | Entity, retirement and compliance | What to review, who owns each task |
+
+The agenda is deliberately tight. If a topic needs more time, it becomes an action item with its own follow-up, not a reason to run two hours over.
+
+## Review last year by job, not by total
+
+A company-wide profit number hides almost everything useful. A contractor can finish a year with a 14% net margin and still be losing money on every bathroom remodel while carrying the business with new-construction framing.
+
+Here is an illustrative example. Say a Hartford remodeling and light-commercial contractor books $2.4 million in revenue and estimates a 28% gross margin. Pulling the job report shows kitchen and bath remodels came in at 31%, new decks at 29%, and small commercial tenant finishes at 19%. The tenant finish work was priced against last year's lumber and drywall costs and never repriced. One line on that report explains roughly $55,000 of lost gross profit.
+
+That finding changes the year. It might mean raising bid markups on tenant work, adding an escalation clause, or declining jobs under a certain size. You can only make that call if the meeting starts with job-level data.
+
+During this part of the meeting, also look at:
+
+- Jobs with large gaps between estimated and actual labor hours
+- Change orders that were done on a handshake and never billed
+- Retainage older than 90 days
+- Subcontractors who worked for you without a current W-9 on file
+
+## Set targets you can check every month
+
+A goal like "grow the business" can't be checked in February. A goal like "hold 27% gross margin on every job over $50,000 and keep 45 days of operating cash in the bank" can.
+
+Pick four to six numbers. Good ones for a contractor include revenue, gross margin by job type, backlog in months, days sales outstanding on receivables, and cash on hand as days of overhead. The [SBA's guidance on planning your business](https://www.sba.gov/business-guide/plan-your-business) offers a helpful framework if you want a written plan to sit behind the numbers.
+
+Write each target next to the current actual. Then decide who reports on it and when. With a fixed monthly accounting relationship, that report arrives with your monthly financials, so you are checking the same four numbers every month instead of discovering a problem at tax time.
+
+## Settle owner pay and distributions before the cash does it for you
+
+This is the part of the meeting owners most often skip, and it's the one with the biggest dollar impact.
+
+If your business is taxed as an S corporation, you owe yourself a reasonable salary through payroll before you take distributions. For many owner-operators, that lands somewhere between 40 and 60 percent of net profit, though the IRS looks at your role, your hours and what comparable roles pay. The point of the meeting is to document the number rather than adjusting it each month based on the checking balance.
+
+Using the same example, suppose the contractor nets $310,000 after expenses. A reasonable plan could be a $150,000 salary, about 48% of net, with $120,000 in distributions paid quarterly, and $40,000 left in the business as a cash reserve ahead of slow winter months. Those numbers then feed the Q4 estimate and the first estimated payment of the new year, so tax payments follow a plan.
+
+Three questions to answer in this section:
+
+1. What is each owner's annual salary, and what is the basis for it?
+2. On what dates are distributions paid, and what cash floor must the business hold before a distribution goes out?
+3. What are the estimated tax payment amounts for the year, and who sets the reminder?
+
+Partners should also use this block for a business partner annual review. Compare each partner's capital account, draws taken so far, and any loans to or from the company. Differences between partners are far easier to settle in January with a spreadsheet than in October with hurt feelings.
+
+If the numbers suggest your entity isn't the best fit anymore, say a sole proprietorship that has grown past $100,000 in profit, flag it for a formal [entity type analysis](/what-we-do/advisory/entity-type-analysis) with a projection built on your actual figures.
+
+## Decide on equipment and major purchases with the tax effect in view
+
+Contractors buy equipment in bursts: trucks, trailers, excavators, lifts. The mistake is buying in December to "save taxes" without checking whether the cash flow supports the payment. A deduction returns only a portion of what you spend.
+
+For each purchase on your list, bring three numbers: the price, the monthly payment if financed, and the estimated first-year tax effect from depreciation under current Section 179 and bonus depreciation rules. Those rules change, so your CPA should confirm the figures for the year in question. Then ask whether the machine will pay for itself in billable hours within 24 months.
+
+This is also the time to settle what gets expensed and what gets capitalized when you repair or improve rental property or your own shop. Our post on [repairs vs capital improvements for Hartford contractors](/resources/understanding-the-difference-between-repairs-and-capital-imp) walks through the IRS tests and safe harbors worth knowing before you spend.
+
+While equipment is on the table, spend five minutes on retirement. A SEP-IRA, Solo 401(k) or SIMPLE IRA can each change your tax bill, and the contribution deadlines differ. Put it on the list now so the choice isn't made in a hurry.
+
+## Leave with a written action list
+
+A meeting without a written output is a conversation. Before anyone stands up, write down every decision and every task, with an owner and a date.
+
+A contractor's list after this meeting might look like this:
+
+- Pay the Q4 estimate by January 15 (owner, with CPA's calculation)
+- Collect missing W-9s and issue 1099-NECs by January 31 (bookkeeper)
+- Reprice tenant finish bids using current material costs by January 20 (owner)
+- Move owner salary to the documented amount starting the next payroll (payroll)
+- Review the excavator purchase against cash on hand by February 15 (owner and CPA)
+- Schedule the next check-in for the end of April (CPA)
+
+Email the list the same day. Review it again at your 90-day check-in. A fixed monthly fee makes this easy to keep up, because the check-in is already part of the relationship and doesn't generate a new invoice each time you ask a question.
+
+If you want the meeting facilitated, James Buss, CPA, and Keely Larson, CPA, run this session for construction clients with the packet already built from your books. Buss CPA is a member of the AICPA and the South Dakota CPA Society, and when you call the office, a person picks up the phone. You can see how we work with builders on our [construction accounting page](/industries/construction).
+
+## Common Questions
+
+**When should a contractor hold a year-end business owner meeting?**
+
+Hold it in the first two weeks of January, before the January 15 estimated tax payment and the January 31 deadline for 1099-NEC and W-2 filings. Your books should be closed through December, or at least through November, so that the profit and WIP figures are accurate enough to base decisions on.
+
+**How long should an annual business planning meeting take?**
+
+Ninety minutes is enough for most owner-operated construction companies with one or two owners. A firm with several partners, multiple entities or heavy equipment purchases may need two sessions. Split the second one off as a follow-up instead of letting the first run past two hours.
+
+**How do I decide between salary and distributions as an S corporation owner?**
+
+Pay yourself a reasonable salary first, documented by your role, hours and comparable industry pay. Then take distributions from remaining profit once the business meets a minimum cash floor. Many owners land at a salary of 40 to 60 percent of net profit, but the right number depends on the facts of your business.
+
+**What if my books aren't current by January?**
+
+Start with a smaller meeting. Use the first 30 minutes to agree on a catch-up plan, then hold the full meeting once December is reconciled. Planning from stale numbers is worse than planning a few weeks later with accurate ones.
+
+## Book your January meeting
+
+If you'd like a CPA to bring the packet, run the agenda and hand you the action list, [contact Buss CPA](/contact) and we'll set a time in Hartford, Sioux Falls or by video before the January 15 deadline.
+
+---
+
+
+### Repairs vs capital improvements: how Hartford contractors decide what to deduct now
+URL: /resources/understanding-the-difference-between-repairs-and-capital-imp
+
+A Hartford contractor pays $14,500 to replace the rooftop heating and cooling unit on the shop, then pays $2,400 to fix a compressor on the unit at the office. Both invoices say "HVAC." One is probably a deduction this year. The other is probably an asset that gets written off over time unless you make a specific election. Mixing them up costs money in either direction, and the rules that sort them out, the IRS tangible property regulations finalized in 2013, still trip up careful owners.
+
+This guide gives you a working framework for repairs vs capital improvements, built around what a construction company in the Hartford and Sioux Falls area actually buys: shop buildings, roofs, heating units, dump trucks, skid steers, excavators, and trailers. It covers the three tests the IRS uses, the safe harbors that settle most small decisions, worked examples with real numbers, and a checklist you can use before you code the next invoice.
+
+## Why one invoice can be an expense or an asset
+
+The tax code lets you deduct ordinary and necessary business expenses in the year you pay them, which is where repairs live. It requires you to capitalize amounts that improve property, which means the cost goes on the balance sheet and comes back as depreciation over years. IRS [Publication 535](https://www.irs.gov/publications/p535) covers the deduction side, and the [tangible property final regulations](https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations) lay out how to tell the two apart.
+
+The gap between the two treatments is large. Most construction equipment and heavy trucks are 5-year property. A shop building is 39-year property. If you capitalize $14,000 of work on a building that should have been deducted, you recover roughly $359 a year instead of $14,000 now. At a 24 percent federal bracket, that is $3,360 of tax you paid early for no reason.
+
+There is a second reason contractors should care. Capitalized costs raise reported net income and equity, and that is what your bank and your surety underwriter read. Capitalize on purpose when it helps your bonding capacity, and expense on purpose when cash matters more. The rules decide what is allowed. Your goals decide which allowed option to pick.
+
+South Dakota does not levy a state individual income tax, so the fight here is purely federal. That keeps the analysis simpler, but it also means the federal return carries all the weight.
+
+## Define the unit of property before you test anything
+
+Every test in the regulations is applied to a unit of property, so you have to decide what the unit is first. A skid steer is one unit. A dump truck is one unit. A building is the structure itself plus nine building systems: HVAC, plumbing, electrical, escalators, elevators, fire protection and alarm, security, gas distribution, and any other system the IRS designates.
+
+This matters because the question "did we replace a major part?" depends on the denominator. Replacing a section of metal roofing is a small slice of the building structure. Replacing the only rooftop unit in a single-unit shop is the replacement of most of the HVAC system. Same dollars, different answer.
+
+## The three tests that turn a repair into an improvement
+
+Under the regulations, an amount paid is an improvement, and must be capitalized, if it results in a betterment, an adaptation, or a restoration of the unit of property. If it does none of those, it is a repair and you deduct it.
+
+### Betterment
+
+A betterment fixes a material defect that existed before you acquired the property, adds something material (an enlargement, an extension, or a meaningful increase in capacity), or materially increases productivity, efficiency, strength, quality, or output.
+
+Here is a trailer example. Replacing worn axles with identical axles is a repair. Replacing them with heavier axles that lift the trailer's rating from 14,000 pounds to 20,000 pounds raises capacity, so it is a betterment. Adding a 1,200 square foot lean-to to the shop is a material addition. Swapping fluorescent fixtures for LEDs usually is not a betterment on its own, because the building does not become materially more productive.
+
+### Adaptation
+
+Adaptation means changing the property to a use that is inconsistent with its intended ordinary use when you placed it in service. Converting a shop bay into a leased office suite or a customer showroom is the classic case. The building stays the same, but its use changed, so the conversion cost is capitalized.
+
+### Restoration
+
+Restoration is the test that catches most contractors. Costs are capitalized if you replace a major component or a substantial structural part of the unit. They are also capitalized if you rebuild the property to like-new condition after the end of its class life, return it to working order after a casualty loss you already claimed, or restore it after it has deteriorated to a state of disrepair and stopped functioning.
+
+Construction equipment in asset class 15.0 has a six-year class life, so an excavator that is eight years old and gets a full rebuild is a restoration candidate even if each individual part was cheap. The rebuild, not the part prices, is what the IRS looks at.
+
+## Three safe harbors that settle most small decisions
+
+The regulations include safe harbors so you do not have to run the three tests on every invoice. Each one has conditions, and two of them require an annual election with your tax return.
+
+| Safe harbor | Threshold | Key conditions | Election |
+|---|---|---|---|
+| De minimis safe harbor | $2,500 per invoice or item without audited financials; $5,000 with an applicable financial statement | Your books must treat the item as an expense, and the same policy applies to all qualifying items that year | Yes, a statement attached to a timely filed return, including extensions |
+| Routine maintenance safe harbor | No dollar limit | Work you reasonably expect to do more than once during the property's class life (more than once in 10 years for buildings) to keep it in ordinary operating condition | No election |
+| Small taxpayer safe harbor for buildings | Lesser of $10,000 or 2% of the building's unadjusted basis | Average gross receipts of $10 million or less over the prior three years, building basis of $1 million or less, and total annual spend on the building under the cap | Yes, annual election statement |
+
+### The de minimis safe harbor election
+
+For most Hartford-area contractors, the de minimis safe harbor election is the workhorse. Without audited financial statements, anything with an invoice or item cost of $2,500 or less can be deducted, even if it would otherwise look like an asset. That covers the $2,200 pressure washer, the $1,900 laser level kit, the $2,400 laptop for the estimator, and the set of heavy-duty shop shelving.
+
+Two cautions. First, the threshold applies per item or per invoice as the invoice is written, so a single $9,000 invoice with five itemized tools priced under $2,500 each can qualify, while a lump-sum $9,000 line does not. Second, you have to actually make the election every year. It is not automatic, and you cannot make it on an amended return.
+
+A separate rule lets you deduct materials and supplies costing $200 or less per item without any election.
+
+### The routine maintenance safe harbor
+
+This one protects the work that keeps iron running: hydraulic hoses, belts, filters, fluids, scheduled service, and wear items that you replace on a predictable cycle. The test is whether you reasonably expected to do the work more than once during the class life. Manufacturer service intervals are the best evidence, so keep them with your maintenance records.
+
+It gets gray fast on big wear items. An excavator undercarriage replaced every three to four years may fit, because you will do it more than once in a six-year class life. A one-time rebuild at year eight probably does not.
+
+### The small taxpayer safe harbor for buildings
+
+Say your shop in Hartford has an unadjusted basis of $450,000. Two percent is $9,000, and that is lower than $10,000, so $9,000 is your cap. If total repairs, maintenance, and improvements to the building for the year come in at $8,400, you can elect to deduct all of it. If they come in at $9,100, the safe harbor is gone for the year. The cap is on the building's whole year of spending, so one big invoice can disqualify the small ones.
+
+## Worked examples from a contractor's shop and yard
+
+Here is how the framework plays out with the kinds of invoices that cross a Hartford contractor's desk. These are illustrations, and the facts on your invoice can change the answer.
+
+| Spend | Likely treatment | Why |
+|---|---|---|
+| $1,800 to patch hail-damaged sections of the shop's steel roof | Repair | Small portion of the building structure, no major component replaced |
+| $42,000 to replace the entire shop roof | Capitalize (restoration) | The roof is a substantial structural part of the building |
+| $2,400 to replace a compressor in the only rooftop unit | Repair or de minimis | Part of the unit, and under $2,500 |
+| $14,500 to replace the entire rooftop unit | Capitalize | Replaces most of the HVAC system |
+| $3,100 for hydraulic hoses and fittings on a skid steer | Repair | Wear items, routine maintenance |
+| $18,000 to replace the engine in a dump truck | Capitalize (restoration) | The engine is a major component of the truck |
+| $2,900 for injectors and a turbo on the same truck | Repair | Individual parts, not the major component |
+| $22,000 to rebuild a 9-year-old excavator to like-new | Capitalize | Rebuild after the end of the class life |
+
+### The roof, with real numbers
+
+Hail hits the shop in July. A roofer patches two panels for $1,800. That is a repair, and it counts against your small taxpayer safe harbor cap of $9,000 if you elect it. Three years later, the roof fails and you spend $42,000 on a full replacement. That is far over the cap, so the safe harbor does not help, and the cost is capitalized. Insurance proceeds complicate this, since a casualty gain or loss can change the basis you start from. Keep the adjuster's report with the invoice.
+
+### The engine overhaul
+
+Vehicles are where owners get surprised. Replacing the engine in a dump truck is the replacement of a major component. Replacing a turbo, injectors, or a head gasket is a repair of parts. If a shop quotes you a "rebuild" and the invoice does not itemize the work, ask them to break it out. The line items often decide the answer. If you are weighing a replacement truck instead, our post on [leasing vs. buying a vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense) walks through how Section 179 changes the math.
+
+## When capitalizing on purpose is the better move
+
+Sometimes an item is clearly an improvement and you still do not want to wait 39 years to deduct it. That is where Section 179 and bonus depreciation come in. [IRS Publication 946](https://www.irs.gov/publications/p946) covers both in detail.
+
+Section 179 lets you elect to expense qualifying property in the year you place it in service, up to an annual dollar limit, and the deduction cannot exceed your taxable business income. For nonresidential buildings, qualifying improvements include roofs, HVAC, fire protection, alarm systems, and security systems. For property placed in service in 2025, the limit is $2.5 million, and 100 percent bonus depreciation was restored for property acquired after January 19, 2025. Limits change, so confirm the numbers for the year you buy.
+
+That means the $42,000 roof and the $14,500 rooftop unit may still be deductible this year, just through a different door. The choice is worth making deliberately. Expensing everything in a low-income year can waste deductions that would have been worth more next year. Capitalizing in a year when your surety is reviewing your statements can support a larger bonding line. A good [business tax](/what-we-do/outsourced-accounting/business-tax) review models both options before you commit.
+
+## What misclassification costs
+
+The risk runs both ways, and the cost is not symmetrical.
+
+**You capitalized something that should have been deducted.** You overpaid tax and spread the deduction over decades. This is fixable, but it takes work. If you treated the item the same way on two or more filed returns, the IRS considers that an accounting method, and the fix is usually Form 3115 with a Section 481(a) adjustment rather than a simple amended return.
+
+**You deducted something that should have been capitalized.** This is the audit exposure. Say you expensed the $42,000 roof and the IRS reclassifies it. At 24 percent, you owe about $10,080 in tax for that year, plus interest, plus a 20 percent accuracy-related penalty of roughly $2,016 if the understatement is substantial or negligent. The deduction does not vanish, but you get it back slowly through depreciation.
+
+The other quiet cost is bad data. Equipment repair costs feed your hourly equipment rates, and those rates feed your bids. If a $18,000 engine swap lands in repair expense, your shop cost per hour for that truck looks higher than it really is, and you may price jobs wrong for years.
+
+## A decision checklist before you code the invoice
+
+Use this order. Stop at the first step that gives you a clear answer.
+
+1. **Identify the unit of property.** Is it the whole building, one of its nine systems, or a single machine?
+2. **Check the price.** If it is $2,500 or less per item or invoice and you make the de minimis election, deduct it.
+3. **Check the materials rule.** Items of $200 or less are materials and supplies, not assets.
+4. **Ask whether it is routine.** Is this work you will repeat more than once during the class life, per the manufacturer's schedule? If yes, document it and deduct it.
+5. **Run the building cap.** For building work, add this invoice to the year's total and compare it to the lesser of $10,000 or 2 percent of basis.
+6. **Run the three tests.** Does it fix a defect, add capacity or size, change the use, or replace a major component or substantial structural part? If any answer is yes, it is an improvement.
+7. **Decide on recovery.** For an improvement, compare Section 179, bonus depreciation, and regular depreciation based on this year's income and your bonding or lending needs.
+8. **Write it down.** Keep the invoice, the itemized breakdown, photos of before and after, and a one-line note explaining the call.
+
+That last step is the cheapest audit protection available. A contemporaneous note on the invoice carries more weight than a reconstruction three years later.
+
+## How the bookkeeping side keeps this clean
+
+Most misclassification starts at data entry. If your bookkeeper codes everything from a repair vendor to "Repairs and Maintenance" by default, the problem is baked in before anyone with tax training looks. A chart of accounts that separates equipment repairs, building repairs, and capital purchases, and a rule that any single invoice over a set amount gets flagged for review, prevents most of the cleanup. Our [accounting system setup](/what-we-do/advisory/accounting-system-setup) work builds those flags in, and your fixed asset schedule gets updated as invoices come in, not once a year.
+
+Buss CPA runs this as part of a fixed monthly fee. Clients get real-time online access to their books, so a flagged invoice is visible before it turns into a year-end surprise. And when you have a question mid-project about whether to sign for the new skid steer this week, someone answers the phone.
+
+## Common Questions
+
+**What is the de minimis safe harbor threshold for 2025?**
+
+It is $2,500 per invoice or item for businesses without an applicable financial statement, and $5,000 for those with one. You must make the election each year by attaching a statement to a timely filed return, including extensions. Your books also need to treat qualifying items as expenses, consistently, for that year.
+
+**Is a roof replacement a repair or a capital improvement?**
+
+A full roof replacement is generally a capital improvement because the roof is a substantial structural part of the building. Patching damaged sections is typically a repair. A capitalized roof may still be fully deductible in year one under Section 179 for nonresidential buildings, if your business income supports it.
+
+**Can I fix a past mistake by filing an amended return?**
+
+Sometimes. If you treated the item the same way on two or more filed returns, it is usually an accounting method, and the fix is Form 3115 with a Section 481(a) adjustment. If the mistake appears on only one return, an amended return may work. A CPA should check which applies before you file anything.
+
+## Get your fixed asset schedule and safe harbor elections reviewed
+
+If your shop, trucks, or yard equipment have not been checked against these rules in the last year or two, start with the fixed asset schedule and last year's election statements. James Buss, CPA and Keely Larson, CPA, both members of the AICPA and the South Dakota CPA Society, review contractors' books in Hartford and Sioux Falls with exactly these questions in mind. [Contact Buss CPA](/contact) to talk through a pending purchase or a past return, and learn more about our [construction accounting work](/industries/construction).
+
+---
+
+
 ### The Job-Site R&D Checklist: Documenting Technical Uncertainty Without Slowing Down Your Crew
 URL: /resources/the-job-site-r-d-checklist-documenting-technical-uncertainty
 

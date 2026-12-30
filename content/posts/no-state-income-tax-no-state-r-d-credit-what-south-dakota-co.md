@@ -1,29 +1,29 @@
 ---
-title: "South Dakota R&D Tax Credit: How Contractors Claim the Federal Credit Through a Pass-Through Entity"
+title: "South Dakota R&D Tax Credit for Contractors"
 slug: no-state-income-tax-no-state-r-d-credit-what-south-dakota-co
 date: 2026-12-30
 content_type: blog
 author: "James Buss, CPA"
-excerpt: "South Dakota has no state income tax, so the federal R&D credit is the only one in play for Hartford and Sioux Falls builders. Here is how it passes through your S corp or partnership to owners."
+excerpt: "South Dakota has no state income tax, so the federal R&D credit is the only one in play for Hartford and Sioux Falls builders. Here is how it passes through an S corporation or partnership to owners."
 image: south-dakota-contractors-reviewing-building-plans.jpg
 image_alt: "Contractors reviewing building plans together at a construction site"
 tags: ["R&D tax credit", "construction tax", "pass-through entities", "South Dakota"]
 categories: [c-a2408c, c-d48863]
 meta_title: "South Dakota R&D Tax Credit for Contractors | Buss CPA"
-meta_description: "South Dakota has no state R&D credit, but contractors can claim the federal credit. See how it flows through S corps and partnerships to owners' returns."
+meta_description: "South Dakota has no state R&D credit, but contractors may qualify for the federal credit. Learn how it passes through S corps and partnerships to owners."
 target_keyword: "South Dakota R&D tax credit"
 secondary_keywords: ["South Dakota contractors tax credits", "Sioux Falls construction CPA", "pass-through entity R&D credit", "Hartford SD construction accounting"]
 canonical_url: https://busscpa.us/resources/no-state-income-tax-no-state-r-d-credit-what-south-dakota-co
 schema_markup: "FAQPage"
 answer_block: "South Dakota has no individual or corporate income tax, so it has no state R&D credit. Contractors claim only the federal Section 41 credit on Form 6765, and it passes through S corporations and partnerships to owners' federal returns on Schedule K-1."
 ---
-Most Hartford and Sioux Falls builders have never looked at the research credit because they assume it belongs to labs and software companies. Meanwhile, a contractor who engineers a new wall assembly, solves a tricky foundation problem on expansive soil, or builds a repeatable prefab process may be doing work the IRS defines as qualified research. South Dakota has no state income tax, so there is no state credit to stack on top. The federal credit is the whole game, and it reaches your personal return through your S corporation or partnership.
+The federal research credit is often associated with labs and software companies, but it is not limited to them. A contractor who engineers a new wall assembly, works through a foundation challenge, or builds a repeatable prefab process may be doing work the IRS defines as qualified research. South Dakota has no state income tax, so there is no state credit to stack on top. The federal credit is the whole game, and it reaches your personal return through your S corporation or partnership.
 
 ## South Dakota has no state R&D credit because it has no state income tax
 
 States that tax income often offer their own research credit, and contractors there can claim a federal credit and a state credit on the same project. South Dakota does not have an individual or corporate income tax, so it has no state credit to offer. That keeps the conversation simple: one credit, one form, one set of rules.
 
-Contractors here do pay the contractors' excise tax, which is a tax on gross receipts from realty improvement work (2% at the time of writing). Because it is figured on receipts rather than profit, a research credit does not reduce it. Confirm current rates and what is taxable on the [South Dakota Department of Revenue](https://dor.sd.gov) site.
+Contractors here do pay the contractors' excise tax, which is a tax on gross receipts from realty improvement work. Because it is figured on receipts rather than profit, a research credit does not reduce it. Confirm current rates and what is taxable on the [South Dakota Department of Revenue](https://dor.sd.gov) site.
 
 One caution for Dell Rapids and other border-area builders. If an owner lives in Minnesota or Iowa, or the entity does work there, that state's income tax and credit rules can apply even though your shop is in South Dakota. Minnesota, for example, has its own research credit. Tell us where owners live and where crews work, and we will sort out which rules apply.
 
@@ -36,28 +36,15 @@ The federal credit comes from Section 41 of the Internal Revenue Code. Work qual
 3. **Elimination of uncertainty.** At the start, you did not know the right design or method, or whether one could be achieved.
 4. **Process of experimentation.** You evaluated alternatives through modeling, testing, trial installations, or revised designs.
 
-In practice, that can look like a design-build firm engineering a new structural system for a hog barn, a framing contractor developing a wall assembly that hits a tighter energy target, or a concrete crew testing mixes and curing methods for winter pours. Routine construction using known methods does not qualify, and neither does work done after the design is settled. Our post on [design-build and the R&E credit](/resources/design-build-how-it-relates-r-e-credit) walks through the four-part test with more project examples.
+In practice, that can look like a design-build firm engineering a new structural system for a hog barn, a framing contractor developing a wall assembly that hits a tighter energy target, or a concrete crew testing mixes and curing methods for winter pours. Routine construction using known methods does not qualify, and neither does work done after the design is settled. Whether a given project qualifies depends on its specific facts.
 
-## How the credit is calculated, with a Hartford example
+## How the credit is calculated
 
-The credit is built on qualified research expenses, or QREs. Those include wages for employees doing or directly supervising the research, supplies used in it, and 65% of what you pay outside contractors for qualified research. The IRS explains the credit and the form used to claim it on its [Form 6765 page](https://www.irs.gov/forms-pubs/about-form-6765).
+The credit is built on qualified research expenses, or QREs. Those generally include wages for employees doing or directly supervising the research, supplies used in it, and a portion of what you pay outside contractors for qualified research. The IRS explains the credit and the form used to claim it on its [Form 6765 page](https://www.irs.gov/forms-pubs/about-form-6765).
 
-Most small contractors use the alternative simplified credit. It equals 14% of QREs that exceed 50% of your average QREs over the prior three years. If you had no QREs in any of those three years, the rate drops to 6% of current-year QREs.
+The IRS offers more than one method for computing the credit, including a regular method and an alternative simplified method. Which one fits depends on your research history and your facts, so our team reviews the options with you before anything is filed.
 
-Here is an illustration. Say a Hartford design-build S corporation has two equal owners and these numbers:
-
-| Item | Amount |
-|---|---|
-| Wages for qualifying design and testing time | $180,000 |
-| Supplies used in testing and prototypes | $20,000 |
-| Outside engineering ($30,000 paid, 65% counts) | $19,500 |
-| **Total QREs** | **$219,500** |
-| Three-year average QREs | $120,000 |
-| Base amount (50% of average) | $60,000 |
-| QREs above base | $159,500 |
-| **Credit at 14%** | **$22,330** |
-
-Each owner's share is $11,165. These figures are invented for illustration. Your real number depends on how much time your people actually spend on qualifying work, and that is where documentation matters.
+Here is a hypothetical illustration. Picture a design-build S corporation with two owners. During the year, its team develops a new wall assembly and tests it in trial installations, while tracking the time, supplies, and outside engineering involved. Those costs become QREs, the credit is computed on Form 6765, and each owner's share appears on their Schedule K-1 by ownership percentage. This is an example only, not a result any business should expect. Real outcomes depend on how much time your people spend on qualifying work, and that is where documentation matters.
 
 Two more points on the math. Under Section 280C, you either reduce your research deduction by the credit or elect a reduced credit on Form 6765. Also, 2025 federal legislation restored the option to deduct domestic research costs in the year paid (new Section 174A) after several years of mandatory amortization. How that interacts with the credit depends on your year, so we model it before filing.
 
@@ -74,13 +61,13 @@ Most South Dakota contractors operate as an S corporation, a multi-member LLC ta
 
 Because South Dakota has no income tax, nothing happens at the state level in any of these cases. There is no state pass-through return and no state credit to track. The credit simply lands on the owner's federal return, where it offsets federal income tax on the contractor's share of profit.
 
-## Limits that catch owners off guard
+## Limits to plan around
 
-The credit is a general business credit, so it cannot reduce your tax below the floor set by the Form 3800 limitation. A year with low taxable income can leave part of the credit unused. Unused amounts can generally be carried back one year and forward up to 20 years, so they are not lost, but the cash benefit is delayed.
+The credit is a general business credit, so it cannot reduce your tax below the floor set by the Form 3800 limitation. A year with low taxable income can leave part of the credit unused. Unused amounts can generally be carried to other tax years, so they are not lost, but the cash benefit may be delayed.
 
-Owners who do not materially participate in the business face passive activity limits. A silent investor in your LLC may not be able to use their share of the credit right away.
+Owners who do not materially participate in the business may be subject to passive activity limits, which can affect when they are able to use their share of the credit.
 
-Startups have one more option. A qualified small business with under $5 million in gross receipts that had no gross receipts more than five years back can elect to apply up to $500,000 of the credit against payroll taxes instead. That election is made on Form 6765, and it generally does not fit an established contractor. Most Hartford firms with years of revenue will claim the credit against income tax.
+Some qualifying small startups can elect to apply part of the credit against payroll taxes instead. That election is made on Form 6765, and it generally does not fit an established contractor. Firms with several years of revenue typically claim the credit against income tax. Check the current IRS instructions for eligibility.
 
 ## Documentation that holds up if the IRS asks
 
@@ -97,7 +84,7 @@ This is easier when your books are built for it. With our outsourced accounting,
 
 Because the credit passes to owners, the entity decides how it is allocated and how much of it you can use. An S corporation allocates strictly by ownership percentage. A partnership can allocate by agreement, within the tax rules. A change in owner pay, distributions, or ownership can shift who benefits and whether anyone has enough tax liability to absorb the credit.
 
-That is a good reason to look at the credit alongside an [entity type analysis](/what-we-do/advisory/entity-type-analysis). We build the projection on your real numbers: compensation, expected profit, QREs, and each owner's other income. Then we can say whether the credit is worth pursuing this year or whether it is better to build documentation now and claim it later. Both James Buss, CPA, and Keely Larson, CPA, are members of the AICPA and the South Dakota CPA Society, and one of them will talk this through with you directly.
+That is a good reason to look at the credit alongside an [entity type analysis](/what-we-do/advisory/entity-type-analysis). We build the projection on your real numbers: compensation, expected profit, QREs, and each owner's other income. Then we can say whether the credit is worth pursuing this year or whether it is better to build documentation now and claim it later. Our CPAs are members of the AICPA and the South Dakota CPA Society, and our team will talk this through with you directly. This article is general information, not tax advice, and rules change, so confirm your situation with a qualified professional.
 
 ## Common Questions
 

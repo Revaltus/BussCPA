@@ -16,6 +16,7 @@ secondary_keywords: ["owner compensation and distributions", "business partner a
 canonical_url: https://busscpa.us/resources/the-meeting-business-owners-must-have-to-kick-off-the-new-ye
 schema_markup: "FAQPage"
 answer_block: "A first-of-the-year business owner meeting is a 90-minute session in early January where owners review last year's results, set measurable goals, plan owner pay and distributions, discuss major purchases, and leave with a written action list. Holding it before the January 15 estimated tax payment date lets decisions rest on current numbers."
+faq_block: [{"question":"When should a business owner hold a first-of-the-year meeting?","answer":"Aim for the first two weeks of January, ahead of the January 15 estimated tax payment date for individuals and the January 31 W-2 and 1099-NEC deadline. Those dates can shift when they fall on a weekend or holiday, so confirm them with your CPA or at IRS.gov."},{"question":"How long should an annual business planning meeting take?","answer":"About 90 minutes works well for most businesses with one or two owners. If you have several partners, multiple entities or many major decisions, consider two sessions. Turn any topic that needs more time into an action item with its own follow-up."},{"question":"Who should attend the meeting?","answer":"Include every owner or partner, your bookkeeper or finance lead, and your CPA. Keeping the group small and giving everyone the same packet of reports means decisions are made with shared information and everyone leaves with the same action list."},{"question":"What should I bring to the meeting?","answer":"Bring a profit and loss statement and balance sheet closed through December, profitability by product, service or project, receivable and payable aging, a cash flow summary, payroll totals including owner wages, and a list of major purchases or hires you are considering."},{"question":"How are owner pay and distributions decided?","answer":"It depends on how your business is structured. For example, the IRS expects S corporation owners who work in the business to receive reasonable compensation through payroll, with distributions handled separately. Your CPA can explain how the rules apply to your entity and help you document a plan."},{"question":"What if my books aren't current by January?","answer":"Start with a shorter meeting. Use the first 30 minutes to agree on a catch-up plan, then hold the full meeting once December is reconciled. Planning from complete, accurate numbers a few weeks later is more useful than planning from partial figures."},{"question":"How can Buss CPA help with this meeting?","answer":"Our team can prepare the packet from your books, run the agenda and provide a written action list. Clients have real-time online access to their financial data, work under a fixed monthly fee, and reach a person when they call. We serve Hartford, Sioux Falls and Dell Rapids."}]
 ---
 Running a business means making important decisions between calls, meetings and deadlines, often with only part of the picture in front of you. A single structured meeting in the first two weeks of January gives those decisions a home, and it takes about 90 minutes.
 
@@ -123,3 +124,27 @@ If you would like help, our team can facilitate this meeting with the packet pre
 ## Plan your first-of-the-year meeting
 
 If you'd like a CPA to bring the packet, run the agenda and hand you the action list, [book your first-of-the-year meeting with Buss CPA](/contact) and we'll set a time in Hartford, Sioux Falls, Dell Rapids or by video.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: When should a business owner hold a first-of-the-year meeting?**
+A: Aim for the first two weeks of January, ahead of the January 15 estimated tax payment date for individuals and the January 31 W-2 and 1099-NEC deadline. Those dates can shift when they fall on a weekend or holiday, so confirm them with your CPA or at IRS.gov.
+
+**Q: How long should an annual business planning meeting take?**
+A: About 90 minutes works well for most businesses with one or two owners. If you have several partners, multiple entities or many major decisions, consider two sessions. Turn any topic that needs more time into an action item with its own follow-up.
+
+**Q: Who should attend the meeting?**
+A: Include every owner or partner, your bookkeeper or finance lead, and your CPA. Keeping the group small and giving everyone the same packet of reports means decisions are made with shared information and everyone leaves with the same action list.
+
+**Q: What should I bring to the meeting?**
+A: Bring a profit and loss statement and balance sheet closed through December, profitability by product, service or project, receivable and payable aging, a cash flow summary, payroll totals including owner wages, and a list of major purchases or hires you are considering.
+
+**Q: How are owner pay and distributions decided?**
+A: It depends on how your business is structured. For example, the IRS expects S corporation owners who work in the business to receive reasonable compensation through payroll, with distributions handled separately. Your CPA can explain how the rules apply to your entity and help you document a plan.
+
+**Q: What if my books aren't current by January?**
+A: Start with a shorter meeting. Use the first 30 minutes to agree on a catch-up plan, then hold the full meeting once December is reconciled. Planning from complete, accurate numbers a few weeks later is more useful than planning from partial figures.
+
+**Q: How can Buss CPA help with this meeting?**
+A: Our team can prepare the packet from your books, run the agenda and provide a written action list. Clients have real-time online access to their financial data, work under a fixed monthly fee, and reach a person when they call. We serve Hartford, Sioux Falls and Dell Rapids.

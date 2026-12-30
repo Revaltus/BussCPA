@@ -87,24 +87,6 @@ Because the credit passes to owners, the entity decides how it is allocated and 
 
 That is a good reason to look at the credit alongside an [entity type analysis](/what-we-do/advisory/entity-type-analysis). We build the projection on your real numbers: compensation, expected profit, QREs, and each owner's other income. Then we can say whether the credit is worth pursuing this year or whether it is better to build documentation now and claim it later. Our CPAs are members of the AICPA and the South Dakota CPA Society, and our team will talk this through with you directly. This article is general information, not tax advice, and rules change, so confirm your situation with a qualified professional.
 
-## Common Questions
-
-**Does South Dakota have a state R&D tax credit?**
-
-No. South Dakota has no individual or corporate income tax, so there is no state research credit. Contractors claim only the federal credit under Section 41, using Form 6765. That credit passes through S corporations and partnerships to the owners' federal returns. Owners who live or work in other states may have separate state rules to consider.
-
-**Can a small contractor really qualify for the federal research credit?**
-
-Yes, if the work meets the four-part test. Contractors who design custom structural systems, develop new building methods, or test materials against performance targets can qualify. Routine construction with known methods does not. Qualification is project by project, and it depends on records showing the uncertainty you faced and the alternatives you tested.
-
-**Does the credit reduce South Dakota's contractors' excise tax?**
-
-No. The contractors' excise tax is based on gross receipts from realty improvement contracts, not on profit. A federal income tax credit has no effect on it. Check the South Dakota Department of Revenue site for current rates and what is taxable.
-
-**How does an S corporation owner get the credit?**
-
-The S corporation computes the credit on Form 6765 and reports each shareholder's share on Schedule K-1 based on ownership percentage. Each shareholder then claims it on Form 3800 with their personal return. Use of the credit is limited by their federal tax liability and, for non-participating owners, by passive activity rules.
-
 ## Find out whether your projects qualify
 
 If you build in Hartford, Sioux Falls, or Dell Rapids and think some of your work involves real engineering problems, [call or send us a note](/contact). A person at Buss CPA answers the phone, and we will look at your projects, your entity, and your owners' returns to tell you whether the federal credit is worth claiming.

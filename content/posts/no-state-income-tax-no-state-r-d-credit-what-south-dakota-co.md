@@ -16,6 +16,7 @@ secondary_keywords: ["South Dakota contractors tax credits", "Sioux Falls constr
 canonical_url: https://busscpa.us/resources/no-state-income-tax-no-state-r-d-credit-what-south-dakota-co
 schema_markup: "FAQPage"
 answer_block: "South Dakota has no individual or corporate income tax, so it has no state R&D credit. Contractors claim only the federal Section 41 credit on Form 6765, and it passes through S corporations and partnerships to owners' federal returns on Schedule K-1."
+faq_block: [{"question":"Does South Dakota have a state R&D tax credit?","answer":"No. South Dakota has no individual or corporate income tax, so there is no state research credit. Contractors may qualify only for the federal credit under Section 41, claimed on Form 6765. It passes through S corporations and partnerships to owners' federal returns. Owners who live or work in other states may have separate state rules to consider."},{"question":"Can a small contractor qualify for the federal research credit?","answer":"It is possible if the work meets the IRS four-part test. Contractors who design custom structural systems, develop new building methods, or test materials against performance goals may qualify. Routine construction with known methods does not. Qualification is project by project and depends on records showing the uncertainty faced and the alternatives tested."},{"question":"Does the credit reduce South Dakota's contractors' excise tax?","answer":"No. The contractors' excise tax is based on gross receipts from realty improvement work, not on profit. A federal income tax credit does not change it. Check the South Dakota Department of Revenue website for current rates and what is taxable."},{"question":"How does an S corporation owner receive the credit?","answer":"The S corporation computes the credit on Form 6765 and reports each shareholder's share on Schedule K-1 based on ownership percentage. Each shareholder then claims it on Form 3800 with their personal return. Use of the credit can be limited by federal tax liability and, for owners who do not materially participate, by passive activity rules."},{"question":"How do partnerships and multi-member LLCs claim the credit?","answer":"The partnership computes the credit on Form 6765 filed with Form 1065 and reports each partner's share on Schedule K-1, generally following the partnership agreement within the tax rules. Each partner then claims it on Form 3800. Because South Dakota has no income tax, there is no state pass-through step."},{"question":"What records support a research credit claim?","answer":"Helpful records include project-level time for people doing design, engineering, and testing, design iterations and test results tied to the job, separately coded supplies used in testing, and contracts with outside engineers. The IRS has been updating Form 6765 to request more detail, so review the current instructions each year."},{"question":"What if I have little tax liability in a given year?","answer":"The research credit is a general business credit, so the Form 3800 limitation can leave part of it unused in a low-income year. Unused amounts can generally be carried to other tax years. Our team can model how the credit may interact with your entity and owners' returns."}]
 ---
 The federal research credit is often associated with labs and software companies, but it is not limited to them. A contractor who engineers a new wall assembly, works through a foundation challenge, or builds a repeatable prefab process may be doing work the IRS defines as qualified research. South Dakota has no state income tax, so there is no state credit to stack on top. The federal credit is the whole game, and it reaches your personal return through your S corporation or partnership.
 
@@ -107,3 +108,27 @@ The S corporation computes the credit on Form 6765 and reports each shareholder'
 ## Find out whether your projects qualify
 
 If you build in Hartford, Sioux Falls, or Dell Rapids and think some of your work involves real engineering problems, [call or send us a note](/contact). A person at Buss CPA answers the phone, and we will look at your projects, your entity, and your owners' returns to tell you whether the federal credit is worth claiming.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Does South Dakota have a state R&D tax credit?**
+A: No. South Dakota has no individual or corporate income tax, so there is no state research credit. Contractors may qualify only for the federal credit under Section 41, claimed on Form 6765. It passes through S corporations and partnerships to owners' federal returns. Owners who live or work in other states may have separate state rules to consider.
+
+**Q: Can a small contractor qualify for the federal research credit?**
+A: It is possible if the work meets the IRS four-part test. Contractors who design custom structural systems, develop new building methods, or test materials against performance goals may qualify. Routine construction with known methods does not. Qualification is project by project and depends on records showing the uncertainty faced and the alternatives tested.
+
+**Q: Does the credit reduce South Dakota's contractors' excise tax?**
+A: No. The contractors' excise tax is based on gross receipts from realty improvement work, not on profit. A federal income tax credit does not change it. Check the South Dakota Department of Revenue website for current rates and what is taxable.
+
+**Q: How does an S corporation owner receive the credit?**
+A: The S corporation computes the credit on Form 6765 and reports each shareholder's share on Schedule K-1 based on ownership percentage. Each shareholder then claims it on Form 3800 with their personal return. Use of the credit can be limited by federal tax liability and, for owners who do not materially participate, by passive activity rules.
+
+**Q: How do partnerships and multi-member LLCs claim the credit?**
+A: The partnership computes the credit on Form 6765 filed with Form 1065 and reports each partner's share on Schedule K-1, generally following the partnership agreement within the tax rules. Each partner then claims it on Form 3800. Because South Dakota has no income tax, there is no state pass-through step.
+
+**Q: What records support a research credit claim?**
+A: Helpful records include project-level time for people doing design, engineering, and testing, design iterations and test results tied to the job, separately coded supplies used in testing, and contracts with outside engineers. The IRS has been updating Form 6765 to request more detail, so review the current instructions each year.
+
+**Q: What if I have little tax liability in a given year?**
+A: The research credit is a general business credit, so the Form 3800 limitation can leave part of it unused in a low-income year. Unused amounts can generally be carried to other tax years. Our team can model how the credit may interact with your entity and owners' returns.

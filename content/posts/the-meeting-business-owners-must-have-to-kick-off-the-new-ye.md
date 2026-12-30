@@ -1,11 +1,11 @@
 ---
 title: "The January meeting every Hartford contractor should hold"
 slug: the-meeting-business-owners-must-have-to-kick-off-the-new-ye
-date: 2026-12-28
+date: 2027-01-01
 content_type: blog
 author: "James Buss, CPA"
 excerpt: "A 90-minute year-end business owner meeting for Hartford contractors: review jobs, set targets, settle owner pay and distributions, and leave with a written action list."
-image: contractor-owners-planning-meeting-blueprints.jpg
+image: buss-cpa-january-business-meeting.png
 image_alt: "Two construction business owners reviewing job reports and blueprints at a conference table"
 tags: ["Construction", "Business Planning", "Owner Compensation", "Tax Planning"]
 categories: [c-a2408c, c-d48863]
@@ -84,8 +84,6 @@ Write each target next to the current actual. Then decide who reports on it and 
 ## Settle owner pay and distributions before the cash does it for you
 
 This is the part of the meeting owners most often skip, and it's the one with the biggest dollar impact.
-
-![Accountant reviewing financial statements and a calculator to plan owner pay and distributions](/content-assets/owner-pay-calculator-financial-reports.jpg)
 
 If your business is taxed as an S corporation, you owe yourself a reasonable salary through payroll before you take distributions. For many owner-operators, that lands somewhere between 40 and 60 percent of net profit, though the IRS looks at your role, your hours and what comparable roles pay. The point of the meeting is to document the number rather than adjusting it each month based on the checking balance.
 

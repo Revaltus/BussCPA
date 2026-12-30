@@ -1,11 +1,11 @@
 ---
 title: "South Dakota R&D Tax Credit for Contractors"
 slug: no-state-income-tax-no-state-r-d-credit-what-south-dakota-co
-date: 2026-12-30
+date: 2027-01-01
 content_type: blog
 author: "James Buss, CPA"
 excerpt: "South Dakota has no state income tax, so the federal R&D credit is the only one in play for Hartford and Sioux Falls builders. Here is how it passes through an S corporation or partnership to owners."
-image: south-dakota-contractors-reviewing-building-plans.jpg
+image: buss-cpa-sd-r-d-tax-credit.png
 image_alt: "Contractors reviewing building plans together at a construction site"
 tags: ["R&D tax credit", "construction tax", "pass-through entities", "South Dakota"]
 categories: [c-a2408c, c-d48863]

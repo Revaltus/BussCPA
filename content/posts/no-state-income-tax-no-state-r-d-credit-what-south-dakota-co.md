@@ -42,8 +42,6 @@ In practice, that can look like a design-build firm engineering a new structural
 
 The credit is built on qualified research expenses, or QREs. Those include wages for employees doing or directly supervising the research, supplies used in it, and 65% of what you pay outside contractors for qualified research. The IRS explains the credit and the form used to claim it on its [Form 6765 page](https://www.irs.gov/forms-pubs/about-form-6765).
 
-![Accountant working through a tax credit calculation on a laptop with a calculator](/content-assets/accountant-calculating-tax-credit-laptop.jpg)
-
 Most small contractors use the alternative simplified credit. It equals 14% of QREs that exceed 50% of your average QREs over the prior three years. If you had no QREs in any of those three years, the rate drops to 6% of current-year QREs.
 
 Here is an illustration. Say a Hartford design-build S corporation has two equal owners and these numbers:
